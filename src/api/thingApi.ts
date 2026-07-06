@@ -1,4 +1,4 @@
-import BaseApi from "./baseApi";
+import BaseApi from './baseApi';
 
 class ThingApi extends BaseApi {
   constructor() {
