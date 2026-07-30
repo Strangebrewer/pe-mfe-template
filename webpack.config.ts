@@ -5,6 +5,9 @@ import path from 'path';
 import webpack from 'webpack';
 import { createWebpackConfig, defaultShared } from '@bka-stuff/pe-mfe-utils';
 import { fileURLToPath } from 'url';
+import dotenv from 'dotenv';
+
+dotenv.config({ path: '.env.local' });
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
